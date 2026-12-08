@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KV Freight | Import-export et transit en Côte d’Ivoire</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="KV Freight, agence d’import-export en Côte d’Ivoire : fret maritime, aérien et routier, transit en douane et entreposage, avec une seule équipe responsable de votre marchandise.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Cpath d='M7 7h4v18H7zM11 16l8-9h5l-8 9 8 9h-5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--cob:#2f63ff;--mut:#5d6270;--mut2:#6b6f78;--hair:#d9dbe0;--uc:1px;--us:1px;--u:1px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--ink);font-family:Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.A{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400}
+.M{font-family:'JetBrains Mono',ui-monospace,monospace}
+.hwrap{height:165vh;position:relative}
+.hero{position:fixed;inset:0 0 auto 0;height:100vh;height:100svh;background:#fff;z-index:1;overflow:hidden}
+#globe{position:absolute;inset:0;width:100%;height:100%}
+.hf{position:absolute;left:0;width:calc(1440*var(--uc));height:calc(900*var(--uc))}
+/* loader */
+.ld{display:none}
+.js .ld{display:block;position:fixed;inset:0;z-index:300;background:#fff;transition:transform .9s cubic-bezier(.7,0,.2,1)}
+.ld.out{transform:translateY(-100%)}
+.ld video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ldl{position:absolute;z-index:1;top:calc(20px + env(safe-area-inset-top,0px));left:clamp(20px,4.45vw,64px);width:56px}.ldl svg{display:block;width:100%;height:auto}
+html.loading,html.loading body{overflow:hidden}
+/* navbar fixe */
+:root{--nh:64px}
+:focus-visible{outline:2px solid var(--cob);outline-offset:3px}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:#fff;padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.sc{border-bottom-color:var(--hair)}
+.ni{height:var(--nh);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 clamp(20px,4.45vw,64px)}
+.nlogo{display:block;width:56px;flex:none}.nlogo svg{display:block;width:100%;height:auto}
+.nl{display:flex;align-items:center;gap:clamp(20px,2.6vw,40px);font-size:12px;letter-spacing:.09em;text-transform:uppercase}
+.nl a{display:block;padding:10px 0;position:relative;transition:color .2s}
+.nl a[data-sec]:hover,.nl a[aria-current]{color:var(--cob)}
+.nl a[aria-current]:after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--cob)}
+.nl a.nbtn{display:inline-flex;align-items:center;height:40px;padding:0 20px;background:var(--cob);color:#fff;border-radius:2px;transition:background .2s}
+.nl a.nbtn:hover{background:#1f4fe0;color:#fff}
+.nb{display:none;width:44px;height:44px;margin-right:-10px;background:none;border:0;cursor:pointer;color:var(--ink);align-items:center;justify-content:center}
+.nb span,.nb span:before,.nb span:after{display:block;width:22px;height:2px;background:currentColor;position:relative;transition:transform .25s,background .25s}
+.nb span:before,.nb span:after{content:"";position:absolute;left:0}
+.nb span:before{top:-7px}.nb span:after{top:7px}
+.nb[aria-expanded=true] span{background:transparent}
+.nb[aria-expanded=true] span:before{top:0;transform:rotate(45deg)}
+.nb[aria-expanded=true] span:after{top:0;transform:rotate(-45deg)}
+@media (max-width:860px){
+ .nb{display:flex}
+ .nl{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:4px clamp(20px,4.45vw,64px) 22px;border-bottom:1px solid var(--hair);font-size:14px}
+ .nl.open{display:flex}
+ .nl a{padding:16px 0;border-bottom:1px solid var(--hair)}
+ .nl a[aria-current]:after{display:none}
+ .nl li:last-child{margin-top:18px}
+ .nl a.nbtn{display:flex;justify-content:center;height:46px;border:0}
+}
+.copy{position:absolute;left:calc(200*var(--uc));top:calc(138*var(--uc));width:calc(580*var(--uc))}
+.ov{font-weight:700;font-size:max(calc(22*var(--uc)),14px);line-height:1;text-transform:uppercase;color:var(--cob)}
+.hl{margin-top:calc(20*var(--uc));font-size:calc(152*var(--uc));line-height:1.03;letter-spacing:.005em}
+.ln{display:block;white-space:nowrap}
+.lede{margin-top:calc(34*var(--uc));font-size:max(calc(21*var(--uc)),15px);line-height:1.45;color:var(--mut);max-width:max(calc(480*var(--uc)),260px)}
+.btns{margin-top:calc(32*var(--uc));display:flex;gap:calc(15*var(--uc));flex-wrap:wrap}
+.btn{height:max(calc(52*var(--uc)),44px);padding:0 max(calc(32*var(--uc)),20px);display:inline-flex;align-items:center;border:1.3px solid var(--cob);border-radius:2px;font-size:max(calc(15*var(--uc)),13px);letter-spacing:.09em;text-transform:uppercase;color:var(--cob);transition:.25s}
+.btn.f{background:var(--cob);color:#fff}.btn.f:hover{background:#1f4fe0}.btn:not(.f):hover{background:var(--cob);color:#fff}
+.hz{position:fixed;left:0;top:0;width:100%;z-index:2;pointer-events:none;display:none;will-change:transform,opacity}
+.hz:after{content:"";position:absolute;left:0;right:0;top:100%;height:100vh;background:#fff}
+.copy{will-change:transform,opacity}
+.js .ent{opacity:0}.anim-done .ent{opacity:1!important}
+/* stats */
+.stats{position:relative;z-index:3}
+.pin{position:sticky;top:min(0px,calc(100vh - 900*var(--us)));height:calc(900*var(--us));z-index:1}
+.ph{position:absolute;left:calc(64*var(--us));top:calc(93*var(--us));width:calc(440*var(--us));height:calc(236*var(--us));overflow:hidden;background:#1d3b44}
+.ph i{position:absolute;inset:0;background:linear-gradient(90deg,#1d3b44 0 38%,#c8402f 38% 52%,#2a4f8f 52% 66%,#9aa3a8 66% 80%,#c8402f 80%);}
+.ph.ent{clip-path:inset(100% 0 0 0)}
+.big{position:absolute;left:calc(64*var(--us));top:calc(383*var(--us));font-size:calc(105*var(--us));line-height:1;letter-spacing:.02em}
+.col{position:relative;margin-top:calc(-900*var(--us));height:calc(371*var(--us) + 5*166*var(--us) + 140*var(--us))}
+.intro{position:absolute;left:calc(594*var(--us));top:calc(117*var(--us));width:calc(440*var(--us));font-size:max(calc(20*var(--us)),14px);line-height:1.4;color:var(--mut2)}
+.intro p+p{margin-top:calc(24*var(--us))}
+.intro div{margin-top:calc(22*var(--us));display:flex;gap:calc(26*var(--us))}
+.intro a{color:var(--ink);text-decoration:underline;text-underline-offset:.28em}.intro a:hover{color:var(--cob)}
+.nums{position:absolute;left:calc(993*var(--us));top:calc(371*var(--us));width:calc(384*var(--us))}
+.nums li{height:calc(166*var(--us));position:relative}
+.nums li+li:before{content:"";position:absolute;left:0;right:0;top:calc(-16*var(--us));height:1px;background:var(--hair);transform-origin:left;transform:scaleX(var(--h,1))}
+.n{font-size:calc(82*var(--us));line-height:1;color:var(--cob);font-variant-numeric:tabular-nums;white-space:nowrap}
+.c{margin-top:calc(6*var(--us));font-size:max(calc(19*var(--us)),13px);color:var(--mut2)}
+/* services */
+.track{position:relative;z-index:4;background:#fff}
+.scene{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:linear-gradient(#fff var(--line,50%),#111 var(--line,50%))}
+#vid{position:absolute;display:block;max-width:none}
+.band{position:absolute;left:0;right:0;top:var(--edge-px,50%);bottom:0;overflow:hidden}
+.spd{position:absolute;left:calc(26*var(--u));top:calc(84*var(--u));font-size:max(calc(14*var(--u)),12px);letter-spacing:.06em;color:#111;opacity:0;transition:opacity .5s;z-index:3}
+.pill{position:absolute;left:50%;bottom:calc(36*var(--u));transform:translate(-50%,24px);border:1px solid rgba(255,255,255,.7);border-radius:2px;padding:calc(17*var(--u)) calc(34*var(--u));font-size:max(calc(14*var(--u)),12px);font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#fff;opacity:0;transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1);white-space:nowrap}
+.set .spd{opacity:1}.set .pill{opacity:1;transform:translate(-50%,0)}
+.giant{position:absolute;left:0;top:calc(var(--edge-px,50vh) - 264*var(--u));font-size:calc(330*var(--u));line-height:.8;color:#e9e9e9;white-space:nowrap;mix-blend-mode:darken;will-change:transform}
+.strip{position:absolute;left:0;top:calc(64*var(--u));display:flex;gap:calc(130*var(--u));color:#fff;will-change:transform}
+.lead{display:flex;gap:calc(64*var(--u))}
+.lead h2{font-size:max(calc(88*var(--u)),44px);line-height:.98;white-space:nowrap}.lead h2 span{color:var(--cob)}
+.lead div{width:calc(360*var(--u));font-size:max(calc(18*var(--u)),15px);line-height:1.5;color:rgba(255,255,255,.78)}.lead p+p{margin-top:1em}
+.card{width:calc(380*var(--u));padding:0 calc(36*var(--u));border-left:1px solid rgba(255,255,255,.12)}
+.card:first-of-type{border:0}
+.card[data-st="0"] h3,.card[data-st="0"] p{color:transparent}
+.card svg{width:calc(52*var(--u));height:calc(52*var(--u));stroke:#fff;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:max(calc(42*var(--u)),26px);line-height:1.05;margin-top:calc(22*var(--u))}
+.card p{font-size:max(calc(17*var(--u)),14px);line-height:1.5;margin-top:calc(14*var(--u));color:rgba(255,255,255,.78)}
+@media (max-width:900px),(max-aspect-ratio:1/1){
+ .hwrap{height:auto}
+ .hero{position:relative;height:auto;min-height:100svh;display:flex;flex-direction:column}
+ .hf{position:relative;width:auto;height:auto;padding:84px 22px 0;top:0!important}
+ .copy{position:relative;left:0;top:0;width:auto;margin-top:clamp(24px,6vh,64px)}
+ .ov{font-size:14px}.hl{font-size:min(26vw,170px);margin-top:16px}.lede{font-size:15px;margin-top:20px;max-width:420px}
+ .btns{gap:10px;margin-top:20px}.btn{height:40px;padding:0 20px;font-size:11px}
+ .gwrap{position:relative;height:98vw;overflow:hidden;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+ .gwrap #globe{position:absolute}
+ .glow-m{height:0}
+ .stats{padding:56px 22px 72px;display:flex;flex-direction:column}
+ .pin,.col{display:contents}
+ .ph{position:relative;left:0;top:0;width:100%;max-width:620px;height:auto;aspect-ratio:440/236;order:1}
+ .intro{position:relative;left:0;top:0;width:auto;max-width:520px;margin-top:28px;font-size:15px;order:2}
+ .intro div{gap:26px;margin-top:22px}
+ .big{position:relative;left:0;top:0;font-size:min(15.5vw,120px);margin-top:48px;order:3}
+ .nums{position:relative;left:0;top:0;width:auto;margin-top:44px;order:4}
+ .nums li{height:auto;padding:18px 0}.nums li+li:before{top:0}
+ .n{font-size:min(19vw,100px)}.c{font-size:14px}
+ .lead{flex-direction:column;gap:24px}
+}
+@media (prefers-reduced-motion:reduce){.js .ent{opacity:1}}
+
+/* quote + footer */
+.quote{position:relative;z-index:5;background:#fff;padding:calc(110*var(--us)) calc(64*var(--us)) calc(90*var(--us));display:grid;grid-template-columns:1fr 1fr;gap:calc(80*var(--us))}
+.quote h2{font-size:calc(105*var(--us));line-height:1;letter-spacing:.02em}
+.quote .sub{margin-top:calc(28*var(--us));max-width:calc(440*var(--us));font-size:max(calc(17.9*var(--us)),14px);line-height:1.4;color:var(--mut2)}
+.quote .dir{margin-top:calc(28*var(--us));font-size:max(calc(17*var(--us)),13px);line-height:1.6;color:var(--ink)}
+form{display:grid;gap:calc(22*var(--us));align-content:start}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:calc(22*var(--us))}
+label{display:block;font-size:max(calc(12*var(--us)),11px);letter-spacing:.09em;text-transform:uppercase;color:var(--mut2)}
+input,select,textarea{display:block;width:100%;margin-top:8px;padding:12px 0;border:0;border-bottom:1px solid var(--hair);background:transparent;font:400 max(calc(18*var(--us)),15px) Archivo,system-ui,sans-serif;color:var(--ink);border-radius:0}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--cob);outline-offset:2px;border-color:var(--cob)}
+.err{display:block;min-height:1.2em;margin-top:4px;font-size:13px;letter-spacing:0;text-transform:none;color:#b3261e}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button.btn{cursor:pointer;font-family:inherit;justify-self:start}
+.fs{font-size:14px;color:var(--mut2);min-height:1.4em}
+footer{position:relative;z-index:5;background:#111;color:#fff;padding:calc(72*var(--us)) calc(64*var(--us)) calc(36*var(--us));font-size:14px}
+.ft{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:calc(48*var(--us))}
+.fb .A{font-size:34px;letter-spacing:.02em}
+.fb p{margin-top:12px;max-width:340px;line-height:1.5;color:rgba(255,255,255,.7)}
+.fh{font-size:12px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:16px}
+footer li+li{margin-top:10px}
+footer a{transition:color .2s}footer a:hover{color:#a9bcff;text-decoration:underline;text-underline-offset:.28em}
+footer address{font-style:normal;line-height:1.6;color:rgba(255,255,255,.85)}
+.fl{margin-top:calc(64*var(--us));padding-top:24px;border-top:1px solid rgba(255,255,255,.16);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:rgba(255,255,255,.6);font-size:13px}
+.fl nav a{margin-left:24px}
+@media (max-width:900px),(max-aspect-ratio:1/1){.quote{grid-template-columns:1fr;padding:72px 22px;gap:40px}.quote h2{font-size:min(15.5vw,120px)}.quote .sub{max-width:520px;font-size:15px}.row{grid-template-columns:1fr}footer{padding:48px 22px 32px}.ft{grid-template-columns:1fr 1fr;gap:36px}.fb{grid-column:1/-1}.fl{flex-direction:column}.fl nav a{margin:0 20px 0 0}}
+</style>
+<script>document.documentElement.className='js loading'</script>
+</head>
+<body>
+<header class="nav" id="nav">
+ <div class="ni">
+  <a class="nlogo" href="#top" aria-label="KV Freight, retour en haut de page"><svg viewBox="0 0 71 31" fill="#111"><path d="M0 0h9.4v31H0zM12 15.5 21 0h10.5L20 15.5 31.5 31H21z"/><path d="M32.4 0h10.2l7.4 20L57.400 0h10L55.200 31H44.700z"/></svg></a>
+  <nav aria-label="Navigation principale" style="display:contents">
+   <ul class="nl M" id="menu">
+    <li><a href="#about" data-sec="about">À propos</a></li>
+    <li><a href="#services" data-sec="services">Services</a></li>
+    <li><a href="#quote" data-sec="quote">Devis</a></li>
+    <li><a class="nbtn" href="#quote">Demander un devis</a></li>
+   </ul>
+  </nav>
+  <button class="nb" id="nb" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+ </div>
+</header>
+<div class="ld" id="ld" role="status" aria-label="Chargement du site">
+ <video id="ldv" muted playsinline preload="auto" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/2307e4bf-be39-42b4-b579-e168aeccabf0.jpg"></video>
+ <div class="ldl"><svg viewBox="0 0 71 31" fill="#111"><path d="M0 0h9.4v31H0zM12 15.5 21 0h10.5L20 15.5 31.5 31H21z"/><path d="M32.4 0h10.2l7.4 20L57.400 0h10L55.200 31H44.700z"/></svg></div>
+</div>
+<div class="hwrap" id="hw">
+<section class="hero" id="top">
+ <div class="gwrap" style="position:absolute;inset:0"><canvas id="globe" aria-hidden="true"></canvas></div>
+ <div class="hf" id="hf">
+  <div class="copy" id="copy">
+   <div class="ov ent">Agence en Côte d’Ivoire</div>
+   <h1 class="hl A"><span class="ln ent">Import,</span><span class="ln ent">export,</span><span class="ln ent">transit.</span></h1>
+   <p class="lede ent">Fret maritime, aérien et routier, transit en douane : une seule équipe, responsable de votre marchandise de l’origine à la destination.</p>
+   <div class="btns ent"><a class="btn f M" href="#quote">Demander un devis</a><a class="btn M" href="#services">Nos services</a></div>
+  </div>
+ </div>
+</section>
+</div>
+<div class="hz" id="hz"></div>
+
+<section class="stats" id="about">
+ <div class="pin">
+  <div class="ph ent" id="ph" role="img" aria-label="Illustration d’un terminal à conteneurs"><i></i></div>
+  <h2 class="big A" id="big"><span class="ln ent">Nous gérons</span><span class="ln ent">votre fret.</span><span class="ln ent">Nous en</span><span class="ln ent">répondons.</span></h2>
+ </div>
+ <div class="col">
+  <div class="intro ent" id="intro">
+   <p>Tous les services sous un même toit : votre chaîne d’approvisionnement avance au rythme de votre activité.</p>
+   <p>De l’import à l’export, nous coordonnons le transport maritime, aérien et routier ainsi que le transit en douane, pour que vos marchandises circulent sans rupture entre la Côte d’Ivoire et le reste du monde.</p>
+   <div><a href="#services">Nos services</a><a href="#quote">Demander un devis</a></div>
+  </div>
+  <ul class="nums">
+   <li class="ent"><div class="n A" data-to="5">0</div><div class="c">Services réunis sous un même toit</div></li>
+   <li class="ent"><div class="n A" data-to="3">0</div><div class="c">Modes de transport : mer, air et route</div></li>
+   <li class="ent"><div class="n A" data-to="1">0</div><div class="c">Interlocuteur unique, de l’origine à la destination</div></li>
+   <li class="ent"><div class="n A" data-to="1" data-s=" j">0 j</div><div class="c">Jour ouvré maximum pour recevoir votre devis</div></li>
+   <li class="ent"><div class="n A">24/7</div><div class="c">Suivi de vos expéditions</div></li>
+  </ul>
+ </div>
+</section>
+
+<section class="track" id="services">
+ <div class="scene" id="scene">
+  <video id="vid" muted playsinline preload="auto" aria-hidden="true" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/2307e4bf-be39-42b4-b579-e168aeccabf0.jpg"></video>
+  <div class="giant A" id="giant" aria-hidden="true">Nos services</div>
+  <div class="spd M" id="spd" aria-hidden="true">00 KM/H</div>
+  <div class="band"><div class="strip" id="strip">
+   <div class="lead"><h2 class="A">Tout ce dont<br>votre fret a besoin.<br><span>Sous un même toit.</span></h2>
+    <div><p>De l’avion au bateau, du dédouanement à la livraison finale, nous prenons en charge chaque étape de vos importations et de vos exportations.</p><p>Un seul réseau, c’est un seul partenaire, un seul point de contact et une visibilité complète de l’origine à la destination.</p></div></div>
+   <div class="card" data-st="0"><svg viewBox="0 0 38 38"><path d="M4 21l30-12-2-3L4 17zM14 19l-4 11h3l8-9M27 13l-3-6h-3l3 8"/></svg><h3 class="A">Fret<br>aérien</h3><p>Express, prioritaire ou économique, réservé et suivi de bout en bout au départ et à destination de nombreux pays.</p></div>
+   <div class="card" data-st="0"><svg viewBox="0 0 38 38"><path d="M6 22h26l-4 8H10zM12 22v-7h14v7M19 15V9M3 34c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2 3-2 6-2"/></svg><h3 class="A">Fret<br>maritime</h3><p>Conteneurs complets (FCL) et groupage (LCL) vers et depuis la Côte d’Ivoire, avec un transporteur choisi selon le coût et le délai.</p></div>
+   <div class="card" data-st="0"><svg viewBox="0 0 38 38"><path d="M9 4h14l6 6v24H9zM23 4v6h6M14 22l4 4 7-8"/></svg><h3 class="A">Transit<br>et douane</h3><p>Déclarations, classement tarifaire, droits et taxes, inspections : nous préparons votre dossier pour un dédouanement du premier coup.</p></div>
+   <div class="card" data-st="0"><svg viewBox="0 0 38 38"><path d="M3 8h20v18H3zM23 14h7l5 6v6H23M12 30a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM32 30a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM12 29h11"/></svg><h3 class="A">Transport<br>routier</h3><p>Acheminement par camion vers l’intérieur du pays et les pays voisins, avec suivi jusqu’à la livraison finale.</p></div>
+   <div class="card" data-st="0"><svg viewBox="0 0 38 38"><path d="M3 15L19 5l16 10v18H3zM10 33V21h18v12M10 27h18"/></svg><h3 class="A">Entreposage<br>et logistique</h3><p>Stockage sous douane ou général, préparation de commandes et distribution reliés directement au transport.</p></div>
+  </div>
+  <a class="pill" href="#quote">Demander un devis</a></div>
+ </div>
+</section>
+
+<script>
+addEventListener('DOMContentLoaded',function(){
+var D=document.documentElement,$=function(i){return document.getElementById(i)};
+var clamp=function(x,a,b){return Math.min(b||1,Math.max(a||0,x))};
+var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var vw,vh,mob,heroH,B=1,hwH=0,trackTop=0,trackH=0,aboutTop=0,quoteTop=0,sW=0,gW=0,cardX=[],lastY=-1,lastKq=-1,lw=0,lh=0;
+var track=document.querySelector('.track'),strip=$('strip'),giant=$('giant'),cards=Array.prototype.slice.call(document.querySelectorAll('.card')),
+ cardT=cards.map(function(c){return[c.querySelector('h3'),c.querySelector('p')]});
+function measure(){hwH=$('hw').offsetHeight;aboutTop=$('about').offsetTop;trackTop=track.offsetTop;trackH=track.offsetHeight;quoteTop=$('quote').offsetTop;
+ sW=strip.scrollWidth;gW=giant.scrollWidth;cardX=cards.map(function(c){return c.offsetLeft})}
+function units(){
+ vw=D.clientWidth;vh=D.clientHeight;lw=vw;lh=vh;
+ mob=vw<=900||vw<=vh;
+ var uc=Math.min(vw/1440,vh/900);
+ heroH=mob?$('top').offsetHeight:vh;
+ D.style.setProperty('--uc',uc+'px');
+ D.style.setProperty('--us',vw/1440+'px');
+ D.style.setProperty('--u',(mob?Math.min(vw/430,1.4):Math.min(vw/1440,vh/960))+'px');
+ $('hf').style.top=mob?'0':Math.max(0,(vh-900*uc)/2)+'px';
+ B=(strip.scrollWidth+.45*vw)/vw*1.1;track.style.height=(vh*(3.4+B))+'px';place();
+ size();measure();hzSize();lastY=-1;lastKq=-1;lq=-1;lr=-1}
+var rz=0;
+function onResize(){clearTimeout(rz);rz=setTimeout(function(){
+ var w=D.clientWidth,h=D.clientHeight;
+ if(w===lw&&Math.abs(h-lh)<160&&(w<=900||w<=h))return; /* barre d'adresse mobile : on ignore */
+ units()},120)}
+/* ---------- globe ---------- */
+var P={
+NA:[[-165,62],[-140,70],[-100,70],[-80,70],[-62,58],[-55,48],[-70,42],[-76,35],[-81,25],[-97,26],[-97,18],[-88,15],[-80,8],[-92,15],[-105,22],[-117,32],[-124,40],[-125,50],[-150,60]],
+SA:[[-80,8],[-60,10],[-50,0],[-35,-6],[-40,-22],[-55,-35],[-65,-42],[-68,-55],[-74,-48],[-72,-30],[-70,-18],[-81,-5]],
+EA:[[-10,36],[-9,43],[-2,48],[5,54],[10,58],[20,70],[40,68],[70,73],[110,77],[140,72],[170,68],[160,58],[142,50],[130,40],[122,30],[110,20],[105,10],[100,2],[98,16],[88,22],[80,10],[72,20],[58,24],[50,30],[36,36],[28,36],[20,38],[12,38],[0,38]],
+AF:[[-17,21],[-5,36],[10,37],[32,31],[43,12],[51,12],[40,-5],[40,-15],[33,-27],[20,-35],[12,-18],[9,4],[-8,4],[-17,14]],
+AU:[[114,-22],[130,-12],[142,-11],[153,-26],[147,-38],[135,-35],[115,-34]],
+GL:[[-55,60],[-45,83],[-20,80],[-22,70],[-43,60]]};
+function inside(x,y,p){var c=false;for(var i=0,j=p.length-1;i<p.length;j=i++){if((p[i][1]>y)!=(p[j][1]>y)&&x<(p[j][0]-p[i][0])*(y-p[i][1])/(p[j][1]-p[i][1])+p[i][0])c=!c}return c}
+var dots=[],R=Math.PI/180;
+for(var la=-58;la<=80;la+=1.9){var n=Math.round(360*Math.cos(la*R)/1.9),off=(Math.round((la+58)/1.9)%2)*.5;
+ for(var k=0;k<n;k++){var lo=-180+(k+off)*360/n;
+  for(var q in P){if(inside(lo,la,P[q])){dots.push([Math.cos(la*R)*Math.sin(lo*R),Math.sin(la*R),Math.cos(la*R)*Math.cos(lo*R)]);break}}}}
+function v(la,lo){return[Math.cos(la*R)*Math.sin(lo*R),Math.sin(la*R),Math.cos(la*R)*Math.cos(lo*R)]}
+var cities=[{n:'Abidjan',v:v(5.30,-4.01)},{n:'Le Havre',v:v(49.49,0.11)},{n:'Shanghai',v:v(31.23,121.47)}];
+var arcs=[[0,2],[0,1],[1,2]].map(function(a){var A=cities[a[0]].v,B=cities[a[1]].v,w=Math.acos(A[0]*B[0]+A[1]*B[1]+A[2]*B[2]),pts=[];
+ for(var i=0;i<57;i++){var t=i/56,s=Math.sin(w),a1=Math.sin((1-t)*w)/s,b1=Math.sin(t*w)/s,f=1+(.07+.42*w/Math.PI)*Math.sin(Math.PI*t);
+  pts.push([(A[0]*a1+B[0]*b1)*f,(A[1]*a1+B[1]*b1)*f,(A[2]*a1+B[2]*b1)*f])}return pts});
+var cv=$('globe'),cx2=cv.getContext('2d'),dpr=Math.min(devicePixelRatio||1,1.5),CW,CH,uv,ox,oy;
+function size(){var w=cv.parentNode;CW=w.clientWidth;CH=w.clientHeight;cv.width=CW*dpr;cv.height=CH*dpr;
+ if(mob){uv=1.25*vw/800;ox=vw-1440*uv;oy=16-130*uv}else{uv=Math.max(vw/1440,heroH/900);ox=vw-1440*uv;oy=Math.min(0,(heroH-900*uv)/2)}}
+var edge=2;
+function rot(p,lon){var tl=9*R,c=Math.cos(lon),s=Math.sin(lon),x=p[0]*c+p[2]*s,z=-p[0]*s+p[2]*c,y=p[1];
+ var ct=Math.cos(tl),st=Math.sin(tl);return[x,y*ct-z*st,y*st+z*ct]}
+function draw(t){
+ var c=cx2;c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,CW,CH);
+ var rs=RM?1.5:t,ga=RM?1:1-Math.pow(1-clamp(t/1.1),3),lon=(-10-(RM?0:t*2.4))*R;
+ var cx=ox+1166*uv,cy=oy+530*uv,r=400*uv;c.globalAlpha=ga;
+ var g=c.createRadialGradient(cx-.05*r,cy+.08*r,.9*r,cx-.05*r,cy+.08*r,1.5*r);
+ g.addColorStop(0,'rgba(47,99,255,.55)');g.addColorStop(.12,'rgba(90,128,255,.32)');g.addColorStop(.4,'rgba(169,188,255,.16)');g.addColorStop(1,'rgba(238,242,255,0)');
+ c.fillStyle=g;c.fillRect(0,0,CW,CH);
+ g=c.createRadialGradient(cx+.3*r,cy-.42*r,.05*r,cx+.1*r,cy-.15*r,1.25*r);
+ g.addColorStop(0,'#fff');g.addColorStop(.55,'#f6f8ff');g.addColorStop(.85,'#e8eeff');g.addColorStop(1,'#d5dfff');
+ c.beginPath();c.arc(cx,cy,r,0,7);c.fillStyle=g;c.fill();
+ c.save();c.clip();
+ g=c.createRadialGradient(cx,cy,0,cx,cy,r);g.addColorStop(0,'rgba(47,99,255,0)');g.addColorStop(.75,'rgba(47,99,255,.10)');g.addColorStop(1,'rgba(47,99,255,.42)');c.fillStyle=g;c.fillRect(cx-r,cy-r,2*r,2*r);
+ g=c.createLinearGradient(cx-.8*r,cy+.8*r,cx+.2*r,cy-.2*r);g.addColorStop(0,'rgba(47,99,255,.30)');g.addColorStop(1,'rgba(47,99,255,0)');c.fillStyle=g;c.fillRect(cx-r,cy-r,2*r,2*r);
+ var bk=[[],[],[],[],[]],rad=Math.max(.9,1.75*uv);
+ for(var i=0;i<dots.length;i++){var p=rot(dots[i],lon);if(p[2]>.02){bk[Math.min(4,Math.floor(p[2]*5.5))].push(cx+r*p[0],cy-r*p[1],rad*(.5+.5*Math.sqrt(p[2])))}}
+ c.fillStyle='#111';
+ for(var b=0;b<5;b++){c.globalAlpha=ga*(.22+b*.19);c.beginPath();var a=bk[b];for(var j=0;j<a.length;j+=3){c.moveTo(a[j]+a[j+2],a[j+1]);c.arc(a[j],a[j+1],a[j+2],0,7)}c.fill()}
+ c.restore();c.globalAlpha=ga;c.lineWidth=Math.max(1,1.4*uv);
+ c.strokeStyle='rgba(47,99,255,.38)';c.beginPath();c.arc(cx,cy,r,0,7);c.stroke();
+ c.strokeStyle='rgba(255,255,255,.9)';c.beginPath();c.arc(cx,cy,r-.8,-2.4,-.3);c.stroke();
+ c.strokeStyle='rgba(47,99,255,.8)';c.lineWidth=Math.max(1,1.15*uv);
+ arcs.forEach(function(ar,ai){var pr=RM?1:clamp((rs-(1+ai*.18))/1.1),m=Math.floor(pr*56);c.beginPath();var pen=false;
+  for(var i=0;i<=m;i++){var p=rot(ar[i],lon),vis=p[2]>0||p[0]*p[0]+p[1]*p[1]>1;
+   if(vis){var X=cx+r*p[0],Y=cy-r*p[1];pen?c.lineTo(X,Y):c.moveTo(X,Y);pen=true}else pen=false}c.stroke()});
+ cities.forEach(function(ct,i){var p=rot(ct.v,lon),pa=clamp(p[2]*5)*(RM?1:clamp((rs-(.8+i*.16))/.6));if(pa<=0)return;
+  var X=cx+r*p[0],Y=cy-r*p[1],pr=Math.max(3,4.6*uv),fs=mob?Math.max(9.5,12.5*uv):12.5*uv;c.globalAlpha=ga*pa;
+  c.beginPath();c.arc(X,Y,pr,0,7);c.fillStyle='#2f63ff';c.fill();c.lineWidth=1.5;c.strokeStyle='#fff';c.stroke();
+  c.font='500 '+fs+'px "JetBrains Mono",monospace';c.textAlign='center';c.fillStyle='#111';
+  if('letterSpacing' in c)c.letterSpacing='.05em';c.fillText(ct.n.toUpperCase(),X,Y-pr-.55*fs)});
+ c.globalAlpha=1}
+/* ---------- glow (animé par transform, pas de repeinture du dégradé) ---------- */
+var hz=$('hz'),copy=$('copy'),lines=document.querySelectorAll('.hl .ln'),entDone=false,Rx=0,Ry=0,hzH=0,hzOn=false;
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function hzSize(){Rx=Math.max(.75*vw,.9*vh);Ry=.72*vh;hzH=3.3*Ry;
+ var S=[[0,'rgba(255,255,255,0)'],[.985,'rgba(238,242,255,0)'],[1,'rgba(214,224,255,.6)'],[1.06,'#9fb2ff'],[1.14,'#5a80ff'],[1.236,'#2f63ff'],[1.32,'#5a80ff'],[1.42,'#a9bcff'],[1.53,'#dfe6ff'],[1.65,'#fff']];
+ hz.style.height=hzH+'px';
+ hz.style.background='radial-gradient('+Rx+'px '+Ry+'px at 50% '+(hzH/2)+'px,'+S.map(function(s){return s[1]+' '+(s[0]*Rx)+'px'}).join(',')+')'}
+var ease=function(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+function glow(y){
+ var e=(hwH-y)/vh-.47+(mob?.75:0); /* mobile : le hero défile dans le flux, la transition démarre après .25 écran */
+ edge=e;
+ cv.style.opacity=(.45+.55*clamp(e/.7)).toFixed(3);
+ var de=e>.12?e:-.03+.15*Math.exp((e-.12)/.15);
+ var o=1-ease(clamp((-.12-e)/.4));
+ if(o<.002||e>1.04){if(hzOn){hz.style.display='none';hzOn=false}}
+ else{hz.style.transform='translate3d(0,'+(de*vh-Ry-hzH/2).toFixed(1)+'px,0)';hz.style.opacity=o.toFixed(3);if(!hzOn){hz.style.display='block';hzOn=true}}
+ if(!mob)$('top').style.visibility=e<-.06?'hidden':'visible';
+ var k=clamp((.95-e)/.42);
+ copy.style.opacity=entDone?1-k:'';copy.style.transform=entDone?'translateY('+(-5*k*vh/100)+'px)':'';
+ var kq=k<=0?0:k>=1?17:Math.floor(k*16)+1;
+ if(entDone&&kq!==lastKq){lastKq=kq;lines.forEach(function(l,i){
+  if(k>0&&k<1){var j=(((Math.floor(k*16)*9301+49297)%233280)/233280-.5),of=j*.09*(i%2?-1:1);
+   l.style.transform='translateX('+of+'em)';
+   l.style.textShadow=(-1.6*of)+'em 0 0 rgba(47,99,255,'+(.7*k+.15)+'),'+(.8*of)+'em 0 0 rgba(17,17,17,.25)';
+   l.style.clipPath='inset(0 '+(k*k*100)+'% 0 0)'}
+  else{l.style.transform='';l.style.textShadow='';l.style.clipPath=k>=1?'inset(0 100% 0 0)':''}})}}
+/* ---------- navbar ---------- */
+var navEl=$('nav'),nlinks=$$('.nl a[data-sec]'),curSec='',navSc=false,menu=$('menu'),nb=$('nb');
+function navState(y){var sc=y>8;if(sc!==navSc){navSc=sc;navEl.classList.toggle('sc',sc)}
+ var sec=y>=quoteTop-vh*.6?'quote':y>=trackTop-vh*.5?'services':y>=aboutTop-vh*.5?'about':'';
+ if(sec!==curSec){curSec=sec;nlinks.forEach(function(a){if(a.dataset.sec===sec)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}}
+function closeMenu(){menu.classList.remove('open');nb.setAttribute('aria-expanded','false');nb.setAttribute('aria-label','Ouvrir le menu')}
+nb.addEventListener('click',function(){var o=!menu.classList.contains('open');menu.classList.toggle('open',o);nb.setAttribute('aria-expanded',o);nb.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')});
+addEventListener('keydown',function(ev){if(ev.key==='Escape')closeMenu()});
+/* défilement vers les ancres : saut direct si la cible est loin (évite de rejouer toutes les scènes) */
+document.addEventListener('click',function(ev){
+ var a=ev.target.closest&&ev.target.closest('a[href^="#"]');if(!a)return;
+ var id=a.getAttribute('href').slice(1),el=id&&document.getElementById(id);if(!el)return;
+ ev.preventDefault();closeMenu();
+ var y=id==='top'?0:Math.round(el.getBoundingClientRect().top+scrollY);
+ scrollTo({top:y,behavior:(RM||Math.abs(y-scrollY)>2.5*vh)?'auto':'smooth'});
+ try{history.replaceState(null,'',id==='top'?location.pathname+location.search:'#'+id)}catch(e){}});
+/* ---------- entrances ---------- */
+var EZ='cubic-bezier(.2,.7,.2,1)';
+function done(el){return function(){el.classList.remove('ent')}}
+function up(el,d,dur,px){if(RM){el.classList.remove('ent');return}
+ el.animate([{opacity:0,transform:'translateY('+px+'px)'},{opacity:1,transform:'none'}],{duration:dur,delay:d,easing:EZ,fill:'backwards'}).onfinish=done(el)}
+function glitch(el,d){if(RM){el.classList.remove('ent');return}
+ var K=function(o,cl,tx,a,b){return{offset:o,opacity:cl[0],clipPath:cl[1],transform:tx,textShadow:a?(a+'em 0 0 rgba(47,99,255,.7)'+(b?','+b+'em 0 0 rgba(17,17,17,.25)':'')):'none'}};
+ el.animate([
+  {offset:0,opacity:0,clipPath:'inset(0 100% 0 0)',transform:'translateX(-.05em)',textShadow:'-.12em 0 0 rgba(47,99,255,.8),.07em 0 0 rgba(17,17,17,.25)'},
+  {offset:.3,opacity:1,clipPath:'inset(0 38% 0 0)',transform:'translateX(.035em)',textShadow:'.09em 0 0 rgba(47,99,255,.65),-.05em 0 0 rgba(17,17,17,.3)'},
+  {offset:.55,opacity:.8,clipPath:'inset(0)',transform:'translateX(-.018em)',textShadow:'-.045em 0 0 rgba(47,99,255,.55),.025em 0 0 rgba(17,17,17,.2)'},
+  {offset:.78,opacity:1,clipPath:'inset(0)',transform:'translateX(.008em)',textShadow:'.015em 0 0 rgba(47,99,255,.35)'},
+  {offset:1,opacity:1,clipPath:'inset(0)',transform:'none',textShadow:'none'}
+ ],{duration:900,delay:d,easing:'steps(14,end)',fill:'backwards'}).onfinish=done(el)}
+function heroIn(){
+ if(!RM)navEl.animate([{transform:'translateY(-100%)'},{transform:'none'}],{duration:600,easing:EZ});
+  up($$('.ov')[0],150,700,10);lines.forEach(function(l,i){glitch(l,260+130*i)});
+ up($$('.lede')[0],900,800,14);up($$('.btns')[0],1040,800,14);
+ setTimeout(function(){entDone=true;lastY=-1;lastKq=-1},RM?0:1700);
+ setTimeout(function(){D.classList.add('anim-done')},4000)}
+/* stats reveals */
+function once(el,fn){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();fn()}},{rootMargin:'0px 0px -15% 0px'});io.observe(el)}
+if(window.CSS&&CSS.registerProperty)try{CSS.registerProperty({name:'--h',syntax:'<number>',inherits:false,initialValue:1})}catch(e){}
+function count(el){var to=+el.dataset.to,d=+el.dataset.d||0,s=el.dataset.s||'';if(isNaN(to))return;
+ var fmt=function(x){var t=x.toFixed(d);if(el.dataset.sep)t=t.replace(/\B(?=(\d{3})+(?!\d))/g,'\u2009');return t+s};
+ if(RM){el.textContent=fmt(to);return}
+ var t0=performance.now();(function f(n){var k=clamp((n-t0)/1600);el.textContent=fmt(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}
+function statsInit(){
+ var ph=$('ph');once(ph,function(){ph.classList.remove('ent');
+  if(!RM){ph.animate([{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0)'}],{duration:1100,easing:'cubic-bezier(.7,0,.2,1)',fill:'backwards'});
+   ph.firstElementChild.animate([{transform:'scale(1.12)'},{transform:'scale(1)'}],{duration:1600,easing:EZ})}
+  up($('intro'),250,900,14)});
+ once($('big'),function(){$$('#big .ln').forEach(function(l,i){glitch(l,130*i)})});
+ $$('.nums li').forEach(function(li){once(li,function(){var n=li.querySelector('.n');up(li,0,700,12);
+  if(!RM)li.animate([{'--h':0},{'--h':1}],{duration:900,delay:60,easing:'cubic-bezier(.7,0,.2,1)',fill:'backwards'});
+  glitch(n,60);count(n)})})}
+/* loader : la vidéo du camion se joue une fois, puis le site se révèle */
+var ld=$('ld'),lv=$('ldv');
+function startAfterLoader(cb){
+ if(!ld||RM){if(ld)ld.remove();D.classList.remove('loading');cb();return}
+ scrollTo(0,0);
+ var t0=performance.now(),fin=false,played=false,MIN=2200,MAX=9000;
+ lv.src=innerWidth<=900?'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/b3718419-7a0a-478d-bfb0-0ff8bef7f3f7.mp4':'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/409763c0-95f4-49d3-a601-dc564d55072b.mp4';
+ lv.addEventListener('playing',function(){played=true});
+ var pr=lv.play();if(pr&&pr.catch)pr.catch(function(){});
+ function finish(){if(fin)return;fin=true;
+  setTimeout(function(){ld.classList.add('out');D.classList.remove('loading');cb();setTimeout(function(){ld.remove()},1000)},250)}
+ (function tick(){if(fin)return;
+  var el=performance.now()-t0,p;
+  if(played&&lv.duration)p=lv.currentTime/lv.duration;
+  else if(el>3500)p=clamp((el-3500)/1200);
+  else p=Math.min(.15,el/3500*.15);
+  if((p>=.995&&el>=MIN)||lv.ended||el>=MAX){finish();return}
+  requestAnimationFrame(tick)})()}
+/* services */
+var vid=$('vid'),spd=$('spd'),scene=$('scene'),cur=0,seeking=false,ly=0,lt=performance.now(),sp=0,lq=-1,lr=-1,lsp='',lon=false,cst=[];
+vid.addEventListener('seeked',function(){seeking=false});
+function place(){var W,H,l,t,sc=scene;
+ if(mob){W=1.55*vw;H=W*9/16;l=.5*vw-.4*W;t=.36*vh-.448*H}else{var k=Math.max(vw/1920,vh/1080);W=1920*k;H=1080*k;l=(vw-W)/2;t=(vh-H)/2}
+ vid.style.width=W+'px';vid.style.height=H+'px';vid.style.left=l+'px';vid.style.top=t+'px';
+ sc.style.setProperty('--edge-px',(t+.448*H)+'px');sc.style.setProperty('--line',(t+.9*H)+'px');
+ var src=vw<=900?'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/b3718419-7a0a-478d-bfb0-0ff8bef7f3f7.mp4':'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/409763c0-95f4-49d3-a601-dc564d55072b.mp4';if(vid.dataset.s!==src){vid.dataset.s=src;vid.src=src}}
+function clearT(i){cardT[i].forEach(function(t){t.style.backgroundImage='';t.style.webkitBackgroundClip=t.style.backgroundClip='';t.style.webkitTextFillColor=''})}
+function services(y,now){
+ var near=y>trackTop-vh&&y<trackTop+trackH;
+ var q=clamp((y-trackTop)/(2.4*vh)),r=clamp((y-trackTop-2.4*vh)/(B*vh)),vd=vid.duration||4.04,tgt=q*(vd-1/48);
+ if(!near&&q===lq&&r===lr&&cur===tgt){ly=y;lt=now;return}
+ cur+=(tgt-cur)*.2;if(Math.abs(tgt-cur)<.001)cur=tgt;
+ if(near&&!seeking&&vid.readyState>0&&Math.abs(vid.currentTime-cur)>1/40){seeking=true;vid.currentTime=cur}
+ var inst=Math.abs(y-ly)/Math.max(.001,(now-lt)/1000)/32;ly=y;lt=now;sp+=(inst-sp)*.1;
+ var t=String(Math.round(Math.min(99,sp))).padStart(2,'0')+' KM/H';if(t!==lsp){spd.textContent=t;lsp=t}
+ var on=q>=.94;if(on!==lon){lon=on;scene.classList.toggle('set',on)}
+ if(r!==lr){
+  var tx=vw-r*(sW+.45*vw);
+  strip.style.transform='translate3d('+tx+'px,0,0)';
+  giant.style.transform='translate3d('+(vw-r*(gW+vw))+'px,0,0)';
+  for(var i=0;i<cards.length;i++){
+   var s=clamp((.98-(tx+cardX[i])/vw)/.3,-.4,1.6)*100,st=s<=-40?0:s>=160?2:1;
+   if(st===1){
+    var gh='linear-gradient(90deg,#fff '+(s-34)+'%,#2f63ff '+(s-6)+'%,rgba(255,255,255,0) '+(s+26)+'%)',
+        gp='linear-gradient(90deg,rgba(255,255,255,.7) '+(s-34)+'%,#2f63ff '+(s-6)+'%,rgba(255,255,255,0) '+(s+26)+'%)';
+    cardT[i].forEach(function(t,k){t.style.backgroundImage=k?gp:gh;t.style.webkitBackgroundClip=t.style.backgroundClip='text';t.style.webkitTextFillColor='transparent'});
+    if(cst[i]!==1)cards[i].dataset.st='1'}
+   else if(cst[i]!==st){clearT(i);cards[i].dataset.st=st}
+   cst[i]=st}}
+ lq=q;lr=r}
+var T0=performance.now(),lastDraw=0;
+function loop(now){
+ var t=(now-T0)/1000,y=scrollY;
+ if((edge>-.1||RM)&&now-lastDraw>=32){draw(t);lastDraw=now}
+ if(y!==lastY){lastY=y;glow(y);navState(y)}
+ services(y,now);requestAnimationFrame(loop)}
+addEventListener('resize',onResize);
+addEventListener('load',function(){units()});
+(document.fonts&&document.fonts.ready||Promise.resolve()).then(units);
+units();statsInit();requestAnimationFrame(loop);startAfterLoader(function(){T0=performance.now();heroIn()});
+});
+</script>
+<section class="quote" id="quote">
+ <div>
+  <h2 class="A">Demandez<br>un devis</h2>
+  <p class="sub">Indiquez-nous le trajet, la marchandise et les délais. Une équipe unique vous répond avec un prix et un plan de transit.</p>
+  <p class="dir">Réponse sous un jour ouvré.<br>Aucun compte à créer.</p>
+ </div>
+ <form id="qf" novalidate data-endpoint="">
+  <div class="row">
+   <div><label for="nm">Nom</label><input id="nm" name="name" autocomplete="name" required maxlength="80"><span class="err" id="e-nm"></span></div>
+   <div><label for="em">E-mail</label><input id="em" name="email" type="email" autocomplete="email" required maxlength="120"><span class="err" id="e-em"></span></div>
+  </div>
+  <div class="row">
+   <div><label for="or">Origine</label><input id="or" name="origin" maxlength="80"></div>
+   <div><label for="de">Destination</label><input id="de" name="destination" maxlength="80"></div>
+  </div>
+  <div><label for="sv">Service</label><select id="sv" name="service" required><option value="">Choisissez un service</option><option>Fret aérien</option><option>Fret maritime</option><option>Transit et douane</option><option>Transport routier</option><option>Entreposage et logistique</option></select><span class="err" id="e-sv"></span></div>
+  <div><label for="ms">Détails de la marchandise</label><textarea id="ms" name="message" required minlength="10" maxlength="1500"></textarea><span class="err" id="e-ms"></span></div>
+  <div class="hp" aria-hidden="true"><label>Laissez ce champ vide<input name="website" tabindex="-1" autocomplete="off"></label></div>
+  <button class="btn f M" type="submit">Envoyer la demande</button>
+  <p class="fs" id="fs" role="status" aria-live="polite"></p>
+ </form>
+</section>
+<footer>
+ <div class="ft">
+  <div class="fb"><div class="A">KV Freight</div><p>Import, export et transit en Côte d’Ivoire. Une seule équipe, responsable de votre marchandise du départ à l’arrivée.</p></div>
+  <nav aria-label="Navigation du pied de page"><p class="fh">Navigation</p><ul><li><a href="#top">Accueil</a></li><li><a href="#about">À propos</a></li><li><a href="#services">Services</a></li><li><a href="#quote">Devis</a></li></ul></nav>
+  <nav aria-label="Nos services"><p class="fh">Services</p><ul><li><a href="#services">Fret aérien</a></li><li><a href="#services">Fret maritime</a></li><li><a href="#services">Transit et douane</a></li><li><a href="#services">Transport routier</a></li><li><a href="#services">Entreposage et logistique</a></li></ul></nav>
+  <div><p class="fh">Contact</p><address>Abidjan, Côte d’Ivoire</address><p style="margin-top:14px"><a href="#quote" style="text-decoration:underline;text-underline-offset:.28em">Demander un devis</a></p></div>
+ </div>
+ <div class="fl"><p>© 2026 KV Freight. Tous droits réservés.</p><nav aria-label="Informations légales"><a href="confidentialite.html">Politique de confidentialité</a><a href="cgu.html">Conditions générales d’utilisation</a></nav></div>
+</footer>
+
+<script>
+(function(){
+var f=document.getElementById('qf'),st=document.getElementById('fs'),t0=Date.now();
+function set(id,m){document.getElementById('e-'+id).textContent=m}
+f.addEventListener('submit',function(ev){ev.preventDefault();var d=new FormData(f),ok=true;
+ var nm=(d.get('name')||'').trim(),em=(d.get('email')||'').trim(),sv=d.get('service'),ms=(d.get('message')||'').trim();
+ set('nm',nm.length<2?(ok=false,'Indiquez votre nom.'):'');
+ set('em',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)?'':(ok=false,'Indiquez une adresse e-mail valide.'));
+ set('sv',sv?'':(ok=false,'Choisissez un service.'));
+ set('ms',ms.length<10?(ok=false,'Décrivez votre marchandise en au moins 10 caractères.'):'');
+ if(!ok){st.textContent='Veuillez corriger les champs ci-dessus.';return}
+ if(d.get('website')||Date.now()-t0<3000){st.textContent='Merci.';return}
+ var ep=f.dataset.endpoint;
+ if(!ep){st.textContent='Formulaire non connecté pour le moment : le point de réception côté serveur n’est pas configuré.';return}
+ st.textContent='Envoi en cours...';
+ fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:nm,email:em,origin:d.get('origin'),destination:d.get('destination'),service:sv,message:ms})})
+  .then(function(r){if(!r.ok)throw 0;f.reset();st.textContent='Demande envoyée. Nous répondons sous un jour ouvré.'})
+  .catch(function(){st.textContent='L’envoi a échoué. Réessayez ou écrivez-nous par e-mail.'})});
+})();
+</script>
+</body>
+</html>
